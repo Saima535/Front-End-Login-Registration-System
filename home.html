@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <style>
+        body{
+            background-color: rgb(236, 223, 234);
+            font-family: 'Times New Roman', Times, serif;
+            font-size: large;
+        }
+        .fullbody{
+            text-align: justify;
+            border-radius: 5px;
+            box-shadow: 0px 0px 0px 3px gray;
+            background-color: rgb(248, 243, 248);
+            color: rgb(22, 22, 21);
+            width: 500px;
+            margin: 20px auto;
+            padding: 20px ;
+        }
+        input{
+            background-color: rgb(232, 225, 226);
+            border-radius: 5px;
+            padding: 15px 60px;
+            border: 1px rgb(19, 19, 19);
+            text-align: left;
+        }
+        input:hover{ background-color: pink;}
+        
+        h2{
+            text-align: center;
+        }
+        button{
+            width: 30%;
+            background-color: plum;
+            color: rgb(28, 11, 11);
+            border-radius: 10px;
+            border: 2px;
+            padding: 10px 10px;
+            align-items: right;
+        }
+        button:active{
+    transform: scale(0.95);
+}
+        button:hover{background-color: rgb(186, 126, 242);}
+    </style>
+</head>
+<body>
+    <div class="fullbody">
+        <h2>Registration Form</h2>
+        <form action="index.html" method="get">
+
+         
+            <label for="firstname">First Name</label><br>
+            <input type="text" id="firstname" placeholder="Ummay" required><br><br>
+
+            <label for="secondname">Second Name</label><br>
+            <input type="text" id="secondname" placeholder="Saima"required><br><br>
+            <div class="gender_type">
+                <p>Gender<p>
+                <input type="radio" id="male" name="gender" value="male">Male
+                <input type="radio" id="female" name="gender" value="female">Female
+                <input type="radio" id="other" name="gender" value="other">Other<br><br>
+            </div>
+            
+
+            <label for="birth_date">Birth Date </label><br>
+            <input type="date" id="birth_date" ><br><br>
+
+            <label for="district">District</label><br>
+            <select id="district" >
+                <option value="dhaka">Dhaka</option>
+                <option value="chottogram">Chottogram</option>
+                <option value="sylhet">Sylhet</option>
+                <option value="rajshahi">Rajshahi</option>
+                <option value="barisal">Barisal</option>
+                <option value="cumilla">Cumilla</option>
+            </select>
+                <br><br>
+            <label for="address">Address</label><br>
+            <input type="text" id="address" placeholder="Sector 10,Road 11,House 14,6-A,Uttara,Dhaka-1230. "required><br><br>
+
+            <label for="email">Email</label><br>
+            <input type="email" id="email" placeholder="Usaima@gmail.com"required><br><br>
+
+            <label for="phone">Contact</label><br>
+            <input type="tel" id="phone" placeholder="02344"required><br><br>
+           
+            <label for="account_type">Account For</label><br>
+            <input type="radio" id="account_type" name="account_type"  value="seller"> Seller <br>
+            <input type="radio" id="account_type" name="account_type" value="buyer"> Buyer <br><br>
+
+            <label for="password">Password</label><br>
+            <input type="password" id="password" placeholder="1@wkowfj" required><br><br>
+
+            <button type="submit"><b>SignUp</b></button><br><br>
+
+        </form>
+
+    </div>
+   
+</body>
+</html>

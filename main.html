@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In</title>
+    <style>
+        body{
+            background-color: rgb(232, 222, 222);
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        .login{
+            margin: 20px auto;
+            padding: 20px;
+            width: 300px;
+            color: rgb(6, 6, 6);
+            background-color: rgb(231, 202, 217);
+            box-shadow: 0px 0px 0px 5px gray;
+            border-radius: 8px;
+
+        }
+        h2{
+            text-align: center;
+        }
+        .fp{
+
+        float: right;             
+        }
+        .reg{ 
+
+        float: right;
+        }
+        input
+        
+        {
+           width: 90%;
+           margin: 20px;
+           background-color:rgb(250, 166, 219) ; 
+
+        }
+        .social-btn{
+            padding: 20px;
+            margin: 10px 0;
+            background-color: pink;
+            border-radius: 5px;
+            color: black;
+            display: flex;
+            align-items: center;
+
+            
+        }
+        .google{
+            background-color: antiquewhite;
+        }
+        .google:hover{
+            background-color: plum;
+        }
+        .facebook{
+          background-color: antiquewhite;
+
+        }
+        .facebook:hover{
+            background-color: plum;
+        }
+        .social-btn img{
+            width: 20px;
+            height: 20px;
+            margin-right: 10px;
+        }
+        
+
+        button{
+            background-color: rgb(239, 99, 169);
+            color: rgb(12, 12, 12);
+        }
+        button:hover{
+            background-color: rgb(176, 64, 148);
+        }
+    </style>
+</head>
+<body>
+    <div class="login">
+        <h2>Log In</h2>
+        <form>
+            <div class="login1"> 
+
+           <div class="social-btn google">
+              <img src="https://cdn2.hubspot.net/hubfs/53/image8-2.jpg" alt="Google Logo">
+                 SignUp with Google</div>
+
+            <div class="social-btn facebook">
+               <img src="https://img.freepik.com/premium-photo/facebook-logo_1080029-107.jpg?semt=ais_rp_progressive&w=740&q=80" alt="Facebook Logo">
+                 SignUp with Facebook</div>
+
+
+
+                <label for="username">User Name</label><br>
+                <input type="email" id="username" placeholder="usaima@gmail.com "><br>
+                 <label for="password">Password  <a class="fp" href="recover.html">Forget Password?</a></label><br>
+                <input type="password" id="password" placeholder="!23#45gty"><br>
+                <button type="submit">LOGIN</button>
+                <a  class="reg" href="home.html">Reigister</a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
